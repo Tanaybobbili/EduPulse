@@ -11,4 +11,4 @@
 | 7 | Core Lightning Web Components |
 | 8 | Advanced Lightning Web Components |
 | 9 | Security and Testing |
-| 10 | Reports, Deployment and Interview Preparation |
+| 10 | Reports |
