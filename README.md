@@ -133,7 +133,6 @@ docs/
 
 ### EduPulse Home
 
-![EduPulse Home](docs/images/edupulse-home.png)
 
 <img width="1888" height="907" alt="image" src="https://github.com/user-attachments/assets/fcc452d3-1eb3-47ca-9767-ebf67ec1a6a9" />
 
@@ -146,7 +145,6 @@ docs/
 
 ### Student Dashboard
 
-![Student Dashboard](docs/images/student-dashboard.png)
 
 <img width="1910" height="905" alt="image" src="https://github.com/user-attachments/assets/3c7b317f-8a30-41b6-a6d6-e531ccb09ae3" />
 
@@ -155,7 +153,6 @@ docs/
 
 ### Student 360
 
-![Student 360](docs/images/student-360.png)
 
 *Detailed student profile with academic, attendance, performance, risk, and related-record information.*
 
@@ -171,7 +168,6 @@ docs/
 
 ### Student Management
 
-![Student Management](docs/images/student-management.png)
 
 *Student search, filtering, and record navigation.*
 
@@ -181,7 +177,6 @@ docs/
 
 ### Risk Analytics
 
-![Risk Analytics](docs/images/risk-analytics.png)
 
 *Student risk overview and analytics.*
 
@@ -191,7 +186,6 @@ docs/
 
 ### Internship Matcher
 
-![Internship Matcher](docs/images/internship-matcher.png)
 
 *Student-to-opportunity matching score and eligibility evaluation.*
 
@@ -202,7 +196,6 @@ docs/
 
 ### Career Readiness Simulator
 
-![Career Readiness Simulator](docs/images/career-readiness-simulator.png)
 
 *Hypothetical career-readiness and projected-risk calculation.*
 
@@ -217,7 +210,6 @@ docs/
 
 ### Mentor Allocation
 
-![Mentor Allocation](docs/images/mentor-allocation.png)
 
 *Mentor availability, capacity, and student assignment interface.*
 
